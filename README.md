@@ -167,4 +167,10 @@ The orchestrator picks it up automatically the next time someone runs `claude-in
 
 ## License
 
-MIT — see [LICENSE](./LICENSE).
+[Fair Profit License (FPL) v2.0](./LICENSE) — three paths for commercial use:
+
+- **Path A — Full Transparency** (zero cost): open-source all derivatives + publish annual financial statements.
+- **Path B — Traditional Commercial License** (paid): private code/financials, fee tier based on attributable revenue.
+- **Path C — Deep Funding** (paid, ecosystem-first): same fee as Path B, 100% routed to dependencies and public goods.
+
+Non-commercial use is free, perpetual, and irrevocable. See [LICENSE](./LICENSE) for the full text.
