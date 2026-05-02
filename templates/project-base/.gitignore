@@ -1,0 +1,51 @@
+# --- secrets / env ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- logs / runtime ---
+logs/
+*.log
+.cache/
+.tmp/
+
+# --- editors / OS ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.swp
+
+# --- python ---
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ty_cache/
+dist/
+build/
+*.egg-info/
+
+# --- node ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+.pnpm-store/
+coverage/
+
+# --- rust ---
+target/
+
+# --- claude / loop / agent ephemera ---
+.claude/cache/
+.claude/file-history/
+.claude/sessions/
+.claude/projects/
+loop/runs/
+loop/state.json

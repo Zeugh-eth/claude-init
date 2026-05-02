@@ -1,0 +1,12 @@
+# Gitleaks tuning. Default ruleset is good; this file is for project-specific
+# allowlists (e.g. test fixtures that look like secrets but aren't).
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Project-specific allowlist"
+paths = [
+  '''(?i)tests?/fixtures/''',
+  '''(?i)docs?/examples?/''',
+]

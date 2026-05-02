@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+# Treat lockfiles as generated — don't merge or diff loudly.
+*.lock binary
+package-lock.json -diff
+yarn.lock -diff
+pnpm-lock.yaml -diff
+uv.lock -diff
+poetry.lock -diff
+Cargo.lock -diff

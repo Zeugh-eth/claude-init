@@ -1,0 +1,9 @@
+# Repo-level ignores. Note: the templates/ directory contains files the
+# scaffold ships with — those should NOT be ignored, even if a pattern looks
+# similar (e.g. .claude/* in a generated project gets ignored, but the
+# .claude/ inside templates/project-base/ is committed).
+
+.DS_Store
+*.swp
+*.bak
+*.pre-claude-init.*

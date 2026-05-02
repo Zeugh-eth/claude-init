@@ -1,0 +1,19 @@
+# loop-it config — drives a sandboxed Claude that iterates until verify passes.
+# Activate by invoking the `loop-it` skill, or run `loop/run.sh`.
+
+verify_command: "make verify"
+plan_file: "loop/plan.md"
+max_iterations: 25
+
+# Files the loop is allowed to modify (relative globs).
+write_paths:
+  - "src/**"
+  - "tests/**"
+  - "docs/**"
+
+# Files the loop must not touch.
+deny_paths:
+  - ".github/**"
+  - ".claude/settings.json"
+  - "Makefile"
+  - "scripts/verify.sh"
