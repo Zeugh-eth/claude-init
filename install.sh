@@ -75,9 +75,17 @@ for pair in "${LINKS[@]}"; do
     fi
     run "rm \"$dst\""
   elif [[ -e "$dst" ]]; then
-    backup="${dst}.pre-claude-init.$(date +%s)"
-    run "mv \"$dst\" \"$backup\""
-    echo "  · backed up existing $dst -> $backup"
+    # If existing content is byte-identical to the repo source, no backup —
+    # just remove (covers the initial-install case where we already copied
+    # files into the repo). Otherwise, back it up so user data isn't lost.
+    if diff -rq "$dst" "$src" >/dev/null 2>&1; then
+      run "rm -rf \"$dst\""
+      echo "  · removed existing $dst (identical to repo source — no backup needed)"
+    else
+      backup="${dst}.pre-claude-init.$(date +%s)"
+      run "mv \"$dst\" \"$backup\""
+      echo "  · backed up existing $dst -> $backup"
+    fi
   fi
 
   run "ln -s \"$src\" \"$dst\""
